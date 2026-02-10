@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+  display: grid;
+  grid-template-columns: 1fr; /* HP */
+  gap: 16px;
+  padding: 20px;
+}
+
+.card {
+  background: #e5e1d6;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Laptop */
+@media (min-width: 900px) {
+  .container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+  .container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
